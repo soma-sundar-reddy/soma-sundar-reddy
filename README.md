@@ -95,7 +95,7 @@ I’m interested in collaborating with founders, agencies, and small-to-medium b
 - **AI implementation:** Voice workflows and AI-enabled business processes
 - **Automation:** Integrations and repetitive-work reduction
 
-For business enquiries, visit [thebrandads.in](https://thebrandads.in) or connect with me on [LinkedIn](https://www.linkedin.com/in/soma-sundar-reddy/).
+For business enquiries, visit [thebrandads.in](https://thebrandads.in).
 
 ---
 
